@@ -1,0 +1,201 @@
+movieId,title,industry,genres,mood
+1,Vikram 1,Hollywood,Sports|Drama,dark
+2,Joker 2,Hollywood,Romance|Drama,tense
+3,Interstellar 3,Kollywood,Horror|Thriller,tense
+4,Taare Zameen Par 4,Tollywood,Sci-Fi|Adventure,excited
+5,Pathaan 5,Kollywood,Action|Drama,mind-blown
+6,Jailer 6,Tollywood,Romance|Drama,thoughtful
+7,Dil Chahta Hai 7,Bollywood,Horror|Thriller,mind-blown
+8,Lucifer 8,Bollywood,Sci-Fi|Adventure,peaceful
+9,The Matrix 9,Bollywood,Sci-Fi|Adventure,inspiring
+10,Baahubali 10,Bollywood,Animation|Family,dark
+11,Taare Zameen Par 11,Hollywood,Horror|Thriller,scared
+12,Zindagi Na Milegi Dobara 12,Tollywood,Comedy|Drama,inspiring
+13,3 Idiots 13,Tollywood,Animation|Family,mind-blown
+14,Aavesham 14,Kollywood,Romance|Drama,dark
+15,Avengers Endgame 15,Tollywood,Thriller|Crime,inspiring
+16,Aavesham 16,Hollywood,Animation|Family,thoughtful
+17,Dil Chahta Hai 17,Bollywood,Sports|Drama,mind-blown
+18,Zindagi Na Milegi Dobara 18,Kollywood,Adventure|Fantasy,emotional
+19,Zindagi Na Milegi Dobara 19,Bollywood,Action|Drama,emotional
+20,Taare Zameen Par 20,Kollywood,Animation|Family,mind-blown
+21,KGF 21,Kollywood,Sci-Fi|Adventure,peaceful
+22,Drishyam 22,Kollywood,Romance|Drama,angry
+23,96 23,Bollywood,Romance|Drama,dark
+24,Soul 24,Tollywood,Romance|Drama,scared
+25,Avengers Endgame 25,Bollywood,Thriller|Crime,motivated
+26,Up 26,Bollywood,Sci-Fi|Adventure,tense
+27,3 Idiots 27,Tollywood,Sci-Fi|Adventure,motivated
+28,Titanic 28,Bollywood,Horror|Thriller,mind-blown
+29,Minnal Murali 29,Tollywood,Romance|Drama,tense
+30,Jailer 30,Kollywood,Sports|Drama,excited
+31,Animal 31,Tollywood,Romance|Drama,inspiring
+32,Animal 32,Kollywood,Action|Drama,scared
+33,Inception 33,Kollywood,Romance|Drama,inspiring
+34,Conjuring 34,Kollywood,Adventure|Fantasy,romantic
+35,Titanic 35,Tollywood,Horror|Thriller,tense
+36,3 Idiots 36,Tollywood,Horror|Thriller,peaceful
+37,The Matrix 37,Hollywood,Thriller|Crime,tense
+38,Zindagi Na Milegi Dobara 38,Kollywood,Adventure|Fantasy,peaceful
+39,Lucifer 39,Bollywood,Adventure|Fantasy,excited
+40,Kabir Singh 40,Kollywood,Sports|Drama,dark
+41,Baahubali 41,Tollywood,Action|Drama,tense
+42,KGF 42,Bollywood,Sci-Fi|Adventure,sad
+43,Animal 43,Kollywood,Action|Drama,dark
+44,Sholay 44,Hollywood,Animation|Family,mind-blown
+45,KGF 45,Kollywood,Comedy|Drama,sad
+46,Titanic 46,Kollywood,Sports|Drama,dark
+47,Dil Chahta Hai 47,Bollywood,Action|Drama,mind-blown
+48,Aavesham 48,Kollywood,Horror|Thriller,sad
+49,Avengers Endgame 49,Kollywood,Adventure|Fantasy,sad
+50,Master 50,Kollywood,Comedy|Drama,happy
+51,Interstellar 51,Kollywood,Sci-Fi|Adventure,happy
+52,Up 52,Bollywood,Adventure|Fantasy,happy
+53,Joker 53,Bollywood,Horror|Thriller,mind-blown
+54,Dangal 54,Tollywood,Adventure|Fantasy,tense
+55,Dil Chahta Hai 55,Tollywood,Action|Drama,angry
+56,Avengers Endgame 56,Kollywood,Horror|Thriller,thoughtful
+57,KGF 57,Hollywood,Animation|Family,scared
+58,John Wick 58,Hollywood,Adventure|Fantasy,motivated
+59,Aavesham 59,Hollywood,Sports|Drama,mind-blown
+60,Dil Chahta Hai 60,Kollywood,Romance|Drama,tense
+61,Baahubali 61,Bollywood,Animation|Family,angry
+62,3 Idiots 62,Hollywood,Romance|Drama,scared
+63,Aavesham 63,Kollywood,Sports|Drama,thoughtful
+64,Vikram 64,Kollywood,Sci-Fi|Adventure,tense
+65,Jailer 65,Bollywood,Sports|Drama,sad
+66,KGF 66,Tollywood,Thriller|Crime,romantic
+67,Avengers Endgame 67,Kollywood,Thriller|Crime,tense
+68,Up 68,Tollywood,Animation|Family,happy
+69,Frozen 69,Tollywood,Sports|Drama,happy
+70,96 70,Kollywood,Sci-Fi|Adventure,peaceful
+71,Dangal 71,Kollywood,Horror|Thriller,emotional
+72,Pathaan 72,Tollywood,Thriller|Crime,sad
+73,Zindagi Na Milegi Dobara 73,Hollywood,Horror|Thriller,excited
+74,Lucifer 74,Kollywood,Sports|Drama,happy
+75,Vikram 75,Bollywood,Thriller|Crime,romantic
+76,Up 76,Bollywood,Sci-Fi|Adventure,happy
+77,Zindagi Na Milegi Dobara 77,Tollywood,Romance|Drama,motivated
+78,Pushpa 78,Tollywood,Thriller|Crime,happy
+79,Avengers Endgame 79,Hollywood,Comedy|Drama,tense
+80,Aavesham 80,Hollywood,Action|Drama,emotional
+81,RRR 81,Hollywood,Animation|Family,angry
+82,Interstellar 82,Kollywood,Thriller|Crime,scared
+83,Titanic 83,Bollywood,Sci-Fi|Adventure,mind-blown
+84,Minnal Murali 84,Kollywood,Comedy|Drama,sad
+85,Pathaan 85,Bollywood,Sci-Fi|Adventure,dark
+86,Pushpa 86,Kollywood,Horror|Thriller,peaceful
+87,Joker 87,Bollywood,Adventure|Fantasy,romantic
+88,3 Idiots 88,Hollywood,Sports|Drama,excited
+89,Lucifer 89,Tollywood,Comedy|Drama,romantic
+90,Up 90,Bollywood,Action|Drama,inspiring
+91,Pathaan 91,Bollywood,Thriller|Crime,motivated
+92,Minnal Murali 92,Bollywood,Horror|Thriller,happy
+93,Aavesham 93,Hollywood,Sci-Fi|Adventure,peaceful
+94,John Wick 94,Tollywood,Sports|Drama,thoughtful
+95,Minnal Murali 95,Bollywood,Sci-Fi|Adventure,inspiring
+96,Avengers Endgame 96,Hollywood,Adventure|Fantasy,dark
+97,Jailer 97,Hollywood,Sci-Fi|Adventure,motivated
+98,Titanic 98,Bollywood,Romance|Drama,romantic
+99,Vikram 99,Tollywood,Animation|Family,dark
+100,Baahubali 100,Tollywood,Sports|Drama,inspiring
+101,Up 101,Bollywood,Horror|Thriller,sad
+102,96 102,Bollywood,Horror|Thriller,mind-blown
+103,96 103,Hollywood,Adventure|Fantasy,thoughtful
+104,Taare Zameen Par 104,Tollywood,Animation|Family,dark
+105,Joker 105,Bollywood,Romance|Drama,mind-blown
+106,Interstellar 106,Tollywood,Action|Drama,inspiring
+107,Coco 107,Tollywood,Sports|Drama,sad
+108,Pushpa 108,Hollywood,Horror|Thriller,emotional
+109,Dangal 109,Bollywood,Romance|Drama,inspiring
+110,Dil Chahta Hai 110,Bollywood,Sci-Fi|Adventure,romantic
+111,Titanic 111,Bollywood,Comedy|Drama,emotional
+112,Dil Chahta Hai 112,Tollywood,Sports|Drama,mind-blown
+113,Sholay 113,Kollywood,Thriller|Crime,sad
+114,96 114,Kollywood,Action|Drama,tense
+115,RRR 115,Bollywood,Action|Drama,scared
+116,Minnal Murali 116,Hollywood,Sci-Fi|Adventure,scared
+117,Joker 117,Kollywood,Horror|Thriller,sad
+118,Coco 118,Kollywood,Animation|Family,inspiring
+119,Inception 119,Hollywood,Sci-Fi|Adventure,tense
+120,RRR 120,Kollywood,Sports|Drama,happy
+121,Avengers Endgame 121,Hollywood,Horror|Thriller,emotional
+122,Joker 122,Tollywood,Action|Drama,dark
+123,Animal 123,Hollywood,Comedy|Drama,emotional
+124,Pushpa 124,Tollywood,Horror|Thriller,mind-blown
+125,Lucifer 125,Kollywood,Horror|Thriller,inspiring
+126,Sholay 126,Hollywood,Sports|Drama,emotional
+127,Coco 127,Hollywood,Animation|Family,thoughtful
+128,Aavesham 128,Kollywood,Sci-Fi|Adventure,mind-blown
+129,Conjuring 129,Hollywood,Romance|Drama,scared
+130,John Wick 130,Hollywood,Romance|Drama,mind-blown
+131,Titanic 131,Tollywood,Thriller|Crime,dark
+132,Dangal 132,Tollywood,Animation|Family,mind-blown
+133,Soul 133,Kollywood,Action|Drama,happy
+134,Avengers Endgame 134,Kollywood,Adventure|Fantasy,tense
+135,Drishyam 135,Tollywood,Animation|Family,inspiring
+136,Baahubali 136,Kollywood,Action|Drama,peaceful
+137,Kabir Singh 137,Hollywood,Animation|Family,tense
+138,Frozen 138,Kollywood,Thriller|Crime,sad
+139,Soul 139,Bollywood,Horror|Thriller,thoughtful
+140,John Wick 140,Hollywood,Comedy|Drama,happy
+141,Pushpa 141,Kollywood,Horror|Thriller,mind-blown
+142,Baahubali 142,Bollywood,Action|Drama,dark
+143,Frozen 143,Tollywood,Animation|Family,dark
+144,Inception 144,Kollywood,Action|Drama,romantic
+145,96 145,Hollywood,Comedy|Drama,mind-blown
+146,Master 146,Hollywood,Comedy|Drama,peaceful
+147,Animal 147,Hollywood,Adventure|Fantasy,inspiring
+148,KGF 148,Hollywood,Romance|Drama,mind-blown
+149,Joker 149,Hollywood,Thriller|Crime,sad
+150,Coco 150,Kollywood,Sci-Fi|Adventure,tense
+151,Interstellar 151,Hollywood,Horror|Thriller,emotional
+152,Joker 152,Hollywood,Horror|Thriller,sad
+153,Aavesham 153,Kollywood,Romance|Drama,inspiring
+154,Titanic 154,Bollywood,Horror|Thriller,romantic
+155,Minnal Murali 155,Tollywood,Action|Drama,romantic
+156,Pathaan 156,Hollywood,Sci-Fi|Adventure,mind-blown
+157,The Matrix 157,Tollywood,Horror|Thriller,romantic
+158,Conjuring 158,Tollywood,Horror|Thriller,romantic
+159,Baahubali 159,Kollywood,Sports|Drama,thoughtful
+160,Drishyam 160,Tollywood,Action|Drama,angry
+161,3 Idiots 161,Tollywood,Sports|Drama,inspiring
+162,Vikram 162,Hollywood,Adventure|Fantasy,mind-blown
+163,Joker 163,Hollywood,Animation|Family,angry
+164,Titanic 164,Hollywood,Comedy|Drama,motivated
+165,Up 165,Bollywood,Romance|Drama,inspiring
+166,RRR 166,Hollywood,Adventure|Fantasy,sad
+167,Animal 167,Tollywood,Action|Drama,sad
+168,Zindagi Na Milegi Dobara 168,Kollywood,Adventure|Fantasy,tense
+169,Frozen 169,Tollywood,Adventure|Fantasy,angry
+170,Kabir Singh 170,Tollywood,Sports|Drama,inspiring
+171,Lucifer 171,Tollywood,Comedy|Drama,sad
+172,Baahubali 172,Tollywood,Horror|Thriller,tense
+173,Dil Chahta Hai 173,Hollywood,Thriller|Crime,emotional
+174,Kabir Singh 174,Tollywood,Adventure|Fantasy,emotional
+175,Minnal Murali 175,Bollywood,Sci-Fi|Adventure,emotional
+176,Jailer 176,Kollywood,Sci-Fi|Adventure,happy
+177,Soul 177,Kollywood,Action|Drama,peaceful
+178,Soul 178,Tollywood,Sports|Drama,happy
+179,John Wick 179,Tollywood,Thriller|Crime,angry
+180,The Matrix 180,Tollywood,Action|Drama,romantic
+181,Jailer 181,Kollywood,Animation|Family,angry
+182,Master 182,Tollywood,Thriller|Crime,scared
+183,Minnal Murali 183,Kollywood,Thriller|Crime,excited
+184,KGF 184,Tollywood,Thriller|Crime,thoughtful
+185,RRR 185,Hollywood,Adventure|Fantasy,happy
+186,Avengers Endgame 186,Hollywood,Sports|Drama,sad
+187,RRR 187,Bollywood,Thriller|Crime,tense
+188,Pathaan 188,Kollywood,Romance|Drama,romantic
+189,John Wick 189,Kollywood,Comedy|Drama,peaceful
+190,Master 190,Kollywood,Animation|Family,angry
+191,Frozen 191,Kollywood,Sports|Drama,sad
+192,Baahubali 192,Bollywood,Action|Drama,excited
+193,Dangal 193,Bollywood,Sci-Fi|Adventure,excited
+194,Titanic 194,Tollywood,Romance|Drama,emotional
+195,Interstellar 195,Kollywood,Action|Drama,motivated
+196,Pathaan 196,Tollywood,Animation|Family,tense
+197,Sholay 197,Bollywood,Sci-Fi|Adventure,sad
+198,Joker 198,Kollywood,Action|Drama,dark
+199,Drishyam 199,Tollywood,Romance|Drama,scared
+200,Frozen 200,Hollywood,Animation|Family,tense
